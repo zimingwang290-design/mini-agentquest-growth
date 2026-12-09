@@ -1,8 +1,8 @@
 # One Sentence to Grow AgentQuest
 
-[![Competition Badge](https://make.fun/api/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/badge.svg)](https://make.fun/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
-[![Rank Badge](https://make.fun/api/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/rank.svg?repo=zimingwang290-design/mini-agentquest-growth)](https://make.fun/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard)
-[![Reward Badge](https://make.fun/api/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/reward.svg?repo=zimingwang290-design/mini-agentquest-growth)](https://make.fun/bounties/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard)
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/zimingwang290-design/mini-agentquest-growth/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/zimingwang290-design/mini-agentquest-growth/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 Users can burn three consecutive daily check-ins to mint a rare immutable streak badge, driving continuous retention and daily app opens.
 
